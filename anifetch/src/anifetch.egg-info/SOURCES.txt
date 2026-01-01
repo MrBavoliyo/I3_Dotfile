@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+src/anifetch/__init__.py
+src/anifetch/__main__.py
+src/anifetch/anifetch-static-resize2.sh
+src/anifetch/cli.py
+src/anifetch/core.py
+src/anifetch/utils.py
+src/anifetch.egg-info/PKG-INFO
+src/anifetch.egg-info/SOURCES.txt
+src/anifetch.egg-info/dependency_links.txt
+src/anifetch.egg-info/entry_points.txt
+src/anifetch.egg-info/requires.txt
+src/anifetch.egg-info/top_level.txt
+src/anifetch/assets/example.mp4
+src/anifetch/assets/example.png

@@ -1,0 +1,2 @@
+[console_scripts]
+anifetch = anifetch.__init__:main
