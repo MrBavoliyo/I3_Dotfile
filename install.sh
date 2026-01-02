@@ -2,9 +2,10 @@
 # Complete System Restore Script
 
 echo "--- Installing Essential Packages ---"
-sudo pacman -S --needed alacritty stow git base-devel
+# Added i3 and polybar to the install list
+sudo pacman -S --needed alacritty i3-wm polybar stow git base-devel
 
-# Install yay (since it's in your system root)
+# Install yay
 if ! command -v yay &> /dev/null; then
     echo "Installing yay..."
     git clone https://aur.archlinux.org/yay.git /tmp/yay
@@ -14,6 +15,9 @@ fi
 echo "--- Linking Configs ---"
 cd ~/dotfiles
 stow alacritty
+stow i3       # Added this
+stow polybar  # Added this
+
 # Copying back non-config tools
 cp -r ~/dotfiles/anifetch ~/
 
